@@ -66,21 +66,92 @@
 
 Mmhmm is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
 
-**Areas:** Company
+**Areas:** Remote Collaboration · Screen Recording
 
 ## Mmhmm on APIs.io
 
 Everything profiled for Mmhmm is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mmhmm/](https://apis.io/providers/mmhmm/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Mmhmm API](https://apis.io/apis/mmhmm/mmhmm-api/) — Mmhmm provides video presentation tools; the developer portal is at Airtime pricing page.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Mmhmm Domain Security](https://apis.io/security/mmhmm/mmhmm-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Mmhmm Plans Pricing](https://apis.io/plans/mmhmm/mmhmm-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://equityzen.com/company/mmhmm)
+- [Website](https://www.mmhmm.app)
+- [Documentation](https://help.airtime.com/)
+- [Pricing](https://www.airtime.com/en/pricing)
+- [Support](https://help.airtime.com/hc)
+- [Blog](https://www.airtime.com/en/blog)
+- [Trust centre](https://www.airtime.com/en/legal/trust-center)
+- [Terms of service](https://www.airtime.com/en/legal/terms-of-service)
+- [Privacy policy](https://www.mmhmm.app/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/mmhmm/](https://apis.io/providers/mmhmm/).
+**Kin Score 18.6** — emerging · rubric 0.30.0 · scored 2026-12-16
+
+| Facet | Score |
+|---|---|
+| Discoverability | 46.4 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 54.9 |
+
+**Agent readiness 3.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mmhmm/](https://apis.io/providers/mmhmm/).
 
 ## How this profile is made
 
